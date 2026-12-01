@@ -1,0 +1,76 @@
+.movies-title,
+.movies-list-item {
+  cursor: pointer;
+}
+
+.movies-list-item::marker {
+  color: black;
+}
+
+.dark-green-background {
+  background-color: #015e4c;
+}
+
+.dark-purple-background {
+  background-color: #370475;
+}
+
+.white-text-color {
+  color: white;
+}
+
+a {
+  display: inline-block;
+}
+
+.gallery {
+  width: 75%;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  box-sizing: border-box;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  border: 1px solid rgb(152, 152, 152);
+  padding: 0.5rem;
+  width: 250px;
+  height: 300px;
+  gap: 15px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgb(214, 214, 214);
+}
+
+.product .product-img {
+  display: flex;
+  align-items: center;
+  height: 60%;
+  object-fit: contain;
+  display: inline-block;
+}
+
+.product > .product-name::before {
+  content: '';
+  background-color: #3ac1ef;
+  width: 0.4rem;
+  height: 80%;
+}
+
+.product > .product-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #3ac1ef;
+  font-weight: bold;
+}
+
+.product > .product-price {
+  align-self: flex-start;
+  margin: 0;
+}
