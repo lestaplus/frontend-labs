@@ -6,5 +6,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: '/frontend-labs/lab7/',
+  base: '/frontend-labs/lab7/dist/',
 });
